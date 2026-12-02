@@ -1,0 +1,10 @@
+CLASSICAL CHESS — KINDLE COLORSoft EDITION
+
+1. Upload the contents of this folder to the same website folder as your current chess page.
+2. Replace index.html, styles.css, app.js and engine.js.
+3. Upload the complete assets folder, including assets/pieces and all 12 SVG piece files.
+4. Reload the website on your Kindle Colorsoft.
+
+If the board is still empty, open the Kindle browser menu > Browser Settings and make sure "Disable JavaScript" is turned OFF.
+
+How to play: tap a piece, then tap its legal destination square. White moves first.
